@@ -15,4 +15,37 @@ Cependant, lors de l'implémentation, les limites se sont fait ressentir. ChatGP
 En revanche, l’IA est bien plus fiable lorsqu’il s’agit d’implémenter une seule méthode isolée, sans contexte complexe à gérer.
 
 ## Conclusion
-L'utilisation combinée de ChatGPT et Bard AI permet de couvrir plusieurs étapes du projet, de la rédaction des spécifications au scripting. Bien que ces outils facilitent grandement le travail, ils nécessitent un certain encadrement pour produire des résultats cohérents, notamment dans les phases d’implémentation.
+L'utilisation combinée de ChatGPT et Bard AI permet de couvrir plusieurs étapes du projet, de la rédaction des spécifications au scripting. Bien que ces outils facilitent grandement le travail, ils nécessitent un certain encadrement pour produire des résultats cohérents, notamment dans les phases d’implémentation. Donc pour finir ça m'a permis de pouvoir : 
+
+* Résumer les données en générant un rapport pertinent et exportable.
+
+* Charger les fichiers CSV en un temps optimal.
+
+* Afficher un aperçu clair des données chargées.
+
+* Rechercher efficacement des informations dans l’inventaire consolidé.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
