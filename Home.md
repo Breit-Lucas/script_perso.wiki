@@ -1,6 +1,6 @@
 Bienvenue sur mon travail sur le **Script Perso**.
 
-* [Script Principal](https://github.com/Breit-Lucas/script_perso/blob/main/main.py) | [Tests unitaires ](https://github.com/Breit-Lucas/script_perso/blob/main/tests_unitaires)
+* [Script Principal](https://github.com/Breit-Lucas/script_perso/blob/main/main.py) | [Tests unitaires ](https://github.com/Breit-Lucas/script_perso/blob/main/tests_unitaires.py)
 
 * [Cahier des charges](https://github.com/Breit-Lucas/script_perso/wiki/Cahier-des-charges)
 
