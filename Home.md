@@ -8,4 +8,4 @@ Bienvenue sur mon travail sur le **Script Perso**.
 
 * [IDE avec linter correctement configuré](https://github.com/Breit-Lucas/script_perso/wiki/IDE-avec-linter-correctement-configur%C3%A9)
 
-Petit problème avec la vidéo en attente de la réponse de Mr Dubruille (Mail).
+* [Vidéo d'explication sur le script et les tests unitaires.](https://youtu.be/ewKM3GIE8ck)
